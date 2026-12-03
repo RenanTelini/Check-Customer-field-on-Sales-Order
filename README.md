@@ -9,7 +9,7 @@ A custom Boolean field, **"Use this customer?"**, is added to the Customer Card.
 ## Features
 
 - Adds a custom Boolean field to the Customer table and displays it on the Customer Card.
-- Validates the customer when a customer is selected on a Sales Order.
+- Validates the customer when selected on a Sales Order.
 - Performs an additional validation before posting.
 
 ## Demonstration
