@@ -1,0 +1,33 @@
+# Generated packages and symbols
+*.app
+.alpackages/
+.alcache/
+.snapshots/
+
+# Local VS Code settings and credentials
+.vscode/launch.json
+launch.json.local
+rad.json
+
+# Licenses and test/build outputs
+*.bclicense
+*.flf
+.output/
+out/
+TestResults.xml
+
+# Generated translations (optional, depending on the translation workflow)
+*.g.xlf
+
+# AL specific files
+.alpackages
+*.app
+launch.json
+.alcache/
+.alpackages/
+.altemplates/
+*.g.xlf
+out/
+launch.json.local
+rad.json
+*.xlf
